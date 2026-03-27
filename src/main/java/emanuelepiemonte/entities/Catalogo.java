@@ -12,7 +12,8 @@ import java.util.UUID;
 public abstract class Catalogo {
     @Id
     @GeneratedValue
-    private UUID catalogo_id;
+    @Column(name = "catalogo_id")
+    private UUID catalogoId;
     @Column(name = "codice_isbn", nullable = false)
     private String codiceISBN;
     @Column(nullable = false)
@@ -33,7 +34,7 @@ public abstract class Catalogo {
     }
 
     public UUID getCatalogo_id() {
-        return catalogo_id;
+        return catalogoId;
     }
 
     public String getCodiceISBN() {
@@ -55,7 +56,7 @@ public abstract class Catalogo {
     @Override
     public String toString() {
         return "Catalogo{" +
-                "catalogo_id=" + catalogo_id +
+                "catalogo_id=" + catalogoId +
                 ", codiceISBN='" + codiceISBN + '\'' +
                 ", titolo='" + titolo + '\'' +
                 ", date=" + date +

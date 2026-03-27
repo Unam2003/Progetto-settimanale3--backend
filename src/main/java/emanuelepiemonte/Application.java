@@ -33,6 +33,21 @@ public class Application {
 //
 //        uDAO.save(utente1);
 
+//        Utente utente1FromDB = uDAO.findById("4709ae01-9033-4e26-a2ac-42d982b74e94");
+//        Catalogo harryPotterFromDB = cDao.findLibroById("2ce66611-01ea-48f5-8862-ff55f6d95e32");
+//        Prestito partecipazioneDB = new Prestito("libro", LocalDate.now(), LocalDate.now().plusDays(30), LocalDate.of(2026, 3, 31), utente1FromDB, harryPotterFromDB);
+//
+//        pDAO.save(partecipazioneDB);
 
+        cDao.deleteElementByISBN("978-888-7417561");
+
+        System.out.println(cDao.findByISBN("4669-5461849"));
+
+        System.out.println(cDao.findByYear(LocalDate.of(1986, 9, 15)));
+
+        System.out.println(cDao.findByAuthor("Stephen King"));
+
+        entityManager.close();
+        emf.close();
     }
 }

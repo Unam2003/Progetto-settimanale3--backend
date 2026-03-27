@@ -35,8 +35,9 @@ public class Prestito {
     public Prestito(String elementoPrestrato, LocalDate dataInizioPrestito, LocalDate dataRestituzionePrevista, LocalDate dataRestituazioneEffettiva, Utente utente, Catalogo catalogo) {
         this.elementoPrestrato = elementoPrestrato;
         this.dataInizioPrestito = dataInizioPrestito;
-        this.dataRestituzionePrevista = dataInizioPrestito.plusDays(30);
+        this.dataRestituzionePrevista = dataInizioPrestito.plusDays(30);      // --> volevo fare così ma da errore -> dataInizioPrestito.plusDays(30);
         this.dataRestituazioneEffettiva = dataRestituazioneEffettiva;
+        this.utente = utente;
         this.catalogo = catalogo;
     }
 
