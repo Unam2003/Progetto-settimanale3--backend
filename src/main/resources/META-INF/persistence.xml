@@ -6,6 +6,8 @@
         <class>emanuelepiemonte.entities.Catalogo</class>
         <class>emanuelepiemonte.entities.Libro</class>
         <class>emanuelepiemonte.entities.Rivista</class>
+        <class>emanuelepiemonte.entities.Utente</class>
+        <class>emanuelepiemonte.entities.Prestito</class>
         <properties>
             <property name="jakarta.persistence.jdbc.url"
                       value="jdbc:postgresql://localhost:5432/progetto_settimanale3"/>

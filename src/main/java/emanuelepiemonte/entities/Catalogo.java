@@ -8,13 +8,16 @@ import java.util.UUID;
 @Entity
 @Table(name = "catalogo")
 @Inheritance(strategy = InheritanceType.SINGLE_TABLE)
+@DiscriminatorColumn(name = "tipo_catalogo")
 public abstract class Catalogo {
     @Id
     @GeneratedValue
     private UUID catalogo_id;
+    @Column(name = "codice_isbn", nullable = false)
     private String codiceISBN;
+    @Column(nullable = false)
     private String titolo;
-    @Column(name = "anno_pubblicazione")
+    @Column(name = "anno_pubblicazione", nullable = false)
     private LocalDate date;
     @Column(name = "numero_pagine")
     private int numeroPagine;

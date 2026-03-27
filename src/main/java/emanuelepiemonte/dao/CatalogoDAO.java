@@ -4,6 +4,8 @@ import emanuelepiemonte.entities.Catalogo;
 import jakarta.persistence.EntityManager;
 import jakarta.persistence.EntityTransaction;
 
+import java.util.UUID;
+
 public class CatalogoDAO {
     private final EntityManager em;
 
@@ -18,4 +20,11 @@ public class CatalogoDAO {
         transaction.commit();
         System.out.println("L'elemento del catalogo " + newCatalogo.getTitolo() + " è stato salvato correttamente!");
     }
+
+    public Catalogo findById(String catalogoId) {
+        Catalogo found = em.find(Catalogo.class, UUID.fromString(catalogoId));
+        if (found == null) throw new Error(catalogoId);
+        return found;
+    }
+
 }

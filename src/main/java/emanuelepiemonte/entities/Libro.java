@@ -10,7 +10,6 @@ import java.time.LocalDate;
 public class Libro extends Catalogo {
     private String autore;
     @Enumerated(EnumType.STRING)
-    // --> ovviamente devo convertirla a stringa perché di default gli enum vengono letti come numeri
     private Genere genere; // --> ho preferito fare un enum per genere (l'ho reputo più pulito e sensato)
 
     protected Libro() {
